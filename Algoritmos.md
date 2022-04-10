@@ -70,7 +70,7 @@ Los diagramas de flujo no son usados en la práctica para programar, pero son ú
 El **pseudocódigo** es una descripción estructurada de un algoritmo basada en ciertas convenciones notacionales. Si bien es muy parecido al código que finalmente se escribirá en el computador, el pseudocódigo está pensado para ser leído por humanos.
 
 Una manera de escribir el algoritmo para la ecuación cuadrática en pseudocódigo es la siguiente:
-
+```Text
 leer a
 leer b
 leer c
@@ -90,7 +90,7 @@ o si no:
     escribir 'Las dos soluciones reales son:'
     escribir x1
     escribir x2
-
+```
 Las líneas que comienzan con leer y escribir denotan, respectivamente, la entrada y la salida del programa. Los diferentes casos son representados usando sentencias si y o si no. Las asignaciones siguen la misma notación que en el caso de los diagramas de flujo.
 
 La notación de pseudocódigo es bien liberal. Uno puede mezclar notación de matemáticas con frases en español, siempre que quede absolutamente claro para el lector qué representa cada una de las líneas del algoritmo.
@@ -102,7 +102,7 @@ El producto final de la programación siempre debe ser código que pueda ser eje
 En esta asignatura, usaremos el lenguaje de programación [Python](http://python.org/) para escribir nuestros programas.
 
 El código en Python para resolver la ecuación cuadrática es el siguiente:
-
+```Python
 a \= float(raw\_input('Ingrese a: '))
 b \= float(raw\_input('Ingrese b: '))
 c \= float(raw\_input('Ingrese c: '))
@@ -121,5 +121,5 @@ else:
     print 'x2 =', x2
 
 raw\_input()
-
+```
 A partir de ahora, usted aprenderá a entender, escribir y ejecutar códigos como éste.
