@@ -137,3 +137,7 @@ else:
 raw\_input()
 ```
 A partir de ahora, usted aprenderá a entender, escribir y ejecutar códigos como éste.
+
+# Lenguaje Natural
+
+![image](https://user-images.githubusercontent.com/31961588/162755778-abbf4fc7-4e5d-485d-becc-d5539ca3a16b.png)
