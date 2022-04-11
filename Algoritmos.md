@@ -23,12 +23,19 @@ Consideremos un ejemplo sencillo: un algoritmo para resolver ecuaciones cuadrát
 
 Una [ecuación cuadrática](http://es.wikipedia.org/wiki/Ecuaci%C3%B3n_de_segundo_grado) es una ecuación de la forma \\(ax^2 + bx + c = 0\\), donde \\(a\\), \\(b\\) y \\(c\\) son datos dados, con \\(a\\ne 0\\), y \\(x\\) es la incógnita cuyo valor que se desea determinar.
 
+```Text
+
 Por ejemplo, \\(2x^2 - 5x + 2 = 0\\) es una ecuación cuadrática con \\(a = 2\\), \\(b = -5\\) y \\(c = 2\\). Sus soluciones son \\(x\_1 = 1/2\\) y \\(x\_2 = 2\\), como se puede comprobar fácilmente al reemplazar estos valores en la ecuación. El problema es cómo obtener estos valores en primer lugar.
+
+```
 
 El problema computacional de resolver una ecuación cuadrática puede ser planteado así:
 
-> Dados \\(a\\), \\(b\\) y \\(c\\), entontrar los valores reales de \\(x\\) que satisfacen \\(ax^2 + bx + c = 0\\).
+```Text
 
+Dados \\(a\\), \\(b\\) y \\(c\\), entontrar los valores reales de \\(x\\) que satisfacen \\(ax^2 + bx + c = 0\\).
+
+```
 La entrada del algoritmo, pues, son los valores \\(a\\), \\(b\\) y \\(c\\), y la salida son las raíces reales \\(x\\) (que pueden ser cero, una o dos) de la ecuación. En un programa computacional, los valores de \\(a\\), \\(b\\) y \\(c\\) deberían ser ingresados usando el teclado, y las soluciones \\(x\\) deberían ser mostradas a continuación en la pantalla.
 
 Al estudiar álgebra aprendemos un algoritmo para resolver este problema. Es lo suficientemente detallado para que pueda usarlo cualquier persona, incluso sin saber qué es una ecuación cuadrática, o para que lo pueda hacer un computador. A continuación veremos algunas maneras de describir el procedimiento.
@@ -76,6 +83,7 @@ Los diagramas de flujo no son usados en la práctica para programar, pero son ú
 El **pseudocódigo** es una descripción estructurada de un algoritmo basada en ciertas convenciones notacionales. Si bien es muy parecido al código que finalmente se escribirá en el computador, el pseudocódigo está pensado para ser leído por humanos.
 
 Una manera de escribir el algoritmo para la ecuación cuadrática en pseudocódigo es la siguiente:
+
 ```Text
 leer a
 leer b
