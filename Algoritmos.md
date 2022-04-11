@@ -36,9 +36,9 @@ Al estudiar álgebra aprendemos un algoritmo para resolver este problema. Es lo 
 ### Lenguaje natural[¶](#lenguaje-natural "Enlazar permanentemente con este título")
 
 Durante el proceso mental de diseñar un algoritmo, es común pensar y describir los pasos en la misma manera en que hablamos a diario. Por ejemplo:
-
-> Teniendo los valores de \\(a\\), \\(b\\) y \\(c\\), calcular el discriminante \\(D = b^2 - 4ac\\). Si es discriminante es negativo, entonces la ecuación no tiene soluciones reales. Si es discriminante es igual a cero, entonces la ecuación tiene una única solución real, que es \\(x = -b/2a\\). Si el discriminante es positivo, entonces la ecuación tiene dos soluciones reales, que son \\(x\_1 = (-b - \\sqrt{D})/2a\\) y \\(x\_2 = (-b + \\sqrt{D})/2a\\).
-
+```Text
+Teniendo los valores de \\(a\\), \\(b\\) y \\(c\\), calcular el discriminante \\(D = b^2 - 4ac\\). Si es discriminante es negativo, entonces la ecuación no tiene soluciones reales. Si es discriminante es igual a cero, entonces la ecuación tiene una única solución real, que es \\(x = -b/2a\\). Si el discriminante es positivo, entonces la ecuación tiene dos soluciones reales, que son \\(x\_1 = (-b - \\sqrt{D})/2a\\) y \\(x\_2 = (-b + \\sqrt{D})/2a\\).
+```
 Esta manera de expresar un algoritmo no es ideal, ya que el lenguaje natural es:
 
 *   impreciso: puede tener ambigüedades;
